@@ -1,0 +1,518 @@
+{
+ "baseline": [
+  {
+   "qid": "qa-docker-py-01",
+   "score": 0.28,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 29,
+   "status": "done"
+  },
+  {
+   "qid": "qa-docker-py-02",
+   "score": 0.26,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 12,
+   "status": "done"
+  },
+  {
+   "qid": "qa-docker-py-03",
+   "score": 0.24,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 3,
+   "status": "done"
+  },
+  {
+   "qid": "qa-docker-py-04",
+   "score": 0.92,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 4,
+   "status": "done"
+  },
+  {
+   "qid": "qa-docker-py-05",
+   "score": 0.88,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 8,
+   "status": "done"
+  },
+  {
+   "qid": "qa-docker-py-06",
+   "score": 0.14,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 2,
+   "status": "done"
+  },
+  {
+   "qid": "qa-docker-py-07",
+   "score": 0.88,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 6,
+   "status": "done"
+  },
+  {
+   "qid": "qa-docker-py-08",
+   "score": 0.18,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 4,
+   "status": "done"
+  },
+  {
+   "qid": "qa-docker-py-09",
+   "score": 0.82,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 27,
+   "status": "done"
+  },
+  {
+   "qid": "qa-docker-py-10",
+   "score": 0.44,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 7,
+   "status": "done"
+  },
+  {
+   "qid": "qa-dwave-cloud-client-01",
+   "score": 0.72,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 10,
+   "status": "done"
+  },
+  {
+   "qid": "qa-dwave-cloud-client-02",
+   "score": 0.48,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 12,
+   "status": "done"
+  },
+  {
+   "qid": "qa-dwave-cloud-client-03",
+   "score": 0.92,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 10,
+   "status": "done"
+  },
+  {
+   "qid": "qa-dwave-cloud-client-04",
+   "score": 1.0,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 15,
+   "status": "done"
+  },
+  {
+   "qid": "qa-dwave-cloud-client-05",
+   "score": 0.5,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 10,
+   "status": "done"
+  },
+  {
+   "qid": "qa-dwave-cloud-client-06",
+   "score": 0.26,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 10,
+   "status": "done"
+  },
+  {
+   "qid": "qa-dwave-cloud-client-07",
+   "score": 0.9,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 11,
+   "status": "done"
+  },
+  {
+   "qid": "qa-dwave-cloud-client-08",
+   "score": 0.54,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 6,
+   "status": "done"
+  },
+  {
+   "qid": "qa-dwave-cloud-client-09",
+   "score": 0.48,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 14,
+   "status": "done"
+  },
+  {
+   "qid": "qa-dwave-cloud-client-10",
+   "score": 0.24,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 3,
+   "status": "done"
+  },
+  {
+   "qid": "qa-pint-01",
+   "score": 0.96,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 15,
+   "status": "done"
+  },
+  {
+   "qid": "qa-pint-02",
+   "score": 0.24,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 3,
+   "status": "done"
+  },
+  {
+   "qid": "qa-pint-03",
+   "score": 0.72,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 8,
+   "status": "done"
+  },
+  {
+   "qid": "qa-pint-04",
+   "score": 0.5,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 6,
+   "status": "done"
+  },
+  {
+   "qid": "qa-pint-05",
+   "score": 0.26,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 14,
+   "status": "done"
+  },
+  {
+   "qid": "qa-pint-06",
+   "score": 0.92,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 7,
+   "status": "done"
+  },
+  {
+   "qid": "qa-pint-07",
+   "score": 0.98,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 9,
+   "status": "done"
+  },
+  {
+   "qid": "qa-pint-08",
+   "score": 0.5,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 12,
+   "status": "done"
+  },
+  {
+   "qid": "qa-pint-09",
+   "score": 0.6,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 14,
+   "status": "done"
+  },
+  {
+   "qid": "qa-pint-10",
+   "score": 0.22,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 10,
+   "status": "done"
+  },
+  {
+   "qid": "qa-responses-01",
+   "score": 0.18,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 3,
+   "status": "done"
+  },
+  {
+   "qid": "qa-responses-02",
+   "score": 0.36,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 14,
+   "status": "done"
+  },
+  {
+   "qid": "qa-responses-03",
+   "score": 0.8,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 11,
+   "status": "done"
+  },
+  {
+   "qid": "qa-responses-04",
+   "score": 0.4,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 9,
+   "status": "done"
+  },
+  {
+   "qid": "qa-responses-05",
+   "score": 0.98,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 5,
+   "status": "done"
+  },
+  {
+   "qid": "qa-responses-06",
+   "score": 0.76,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 5,
+   "status": "done"
+  },
+  {
+   "qid": "qa-responses-07",
+   "score": 0.56,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 7,
+   "status": "done"
+  },
+  {
+   "qid": "qa-responses-08",
+   "score": 0.7,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 5,
+   "status": "done"
+  },
+  {
+   "qid": "qa-responses-09",
+   "score": 0.8,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 5,
+   "status": "done"
+  },
+  {
+   "qid": "qa-responses-10",
+   "score": 0.2,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 12,
+   "status": "done"
+  },
+  {
+   "qid": "qa-sanic-01",
+   "score": 0.94,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 14,
+   "status": "done"
+  },
+  {
+   "qid": "qa-sanic-02",
+   "score": 0.78,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 9,
+   "status": "done"
+  },
+  {
+   "qid": "qa-sanic-03",
+   "score": 0.66,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 9,
+   "status": "done"
+  },
+  {
+   "qid": "qa-sanic-04",
+   "score": null,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 1,
+   "status": "done"
+  },
+  {
+   "qid": "qa-sanic-05",
+   "score": 0.18,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 14,
+   "status": "done"
+  },
+  {
+   "qid": "qa-sanic-06",
+   "score": 0.92,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 11,
+   "status": "done"
+  },
+  {
+   "qid": "qa-sanic-07",
+   "score": 0.84,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 28,
+   "status": "done"
+  },
+  {
+   "qid": "qa-sanic-08",
+   "score": 0.18,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 7,
+   "status": "done"
+  },
+  {
+   "qid": "qa-sanic-09",
+   "score": 0.2,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 2,
+   "status": "done"
+  },
+  {
+   "qid": "qa-sanic-10",
+   "score": 0.78,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 3,
+   "status": "done"
+  },
+  {
+   "qid": "qa-tox-01",
+   "score": 0.74,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 11,
+   "status": "done"
+  },
+  {
+   "qid": "qa-tox-02",
+   "score": 0.14,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 8,
+   "status": "done"
+  },
+  {
+   "qid": "qa-tox-03",
+   "score": 0.26,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 14,
+   "status": "done"
+  },
+  {
+   "qid": "qa-tox-04",
+   "score": 0.26,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 13,
+   "status": "done"
+  },
+  {
+   "qid": "qa-tox-05",
+   "score": 0.78,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 12,
+   "status": "done"
+  },
+  {
+   "qid": "qa-tox-06",
+   "score": 0.22,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 15,
+   "status": "done"
+  },
+  {
+   "qid": "qa-tox-07",
+   "score": 0.24,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 1,
+   "status": "done"
+  },
+  {
+   "qid": "qa-tox-08",
+   "score": 0.58,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 18,
+   "status": "done"
+  },
+  {
+   "qid": "qa-tox-09",
+   "score": 0.72,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 8,
+   "status": "done"
+  },
+  {
+   "qid": "qa-tox-10",
+   "score": null,
+   "cost": 0.0,
+   "latency": 0.0,
+   "tool_calls": 4,
+   "status": "done"
+  }
+ ],
+ "sanity_9b": {
+  "qa-pint-01": {
+   "score": 0.98,
+   "len": 2000
+  },
+  "qa-responses-01": {
+   "score": 0.78,
+   "len": 960
+  },
+  "qa-dwave-cloud-client-01": {
+   "score": 0.96,
+   "len": 1888
+  },
+  "qa-sanic-01": {
+   "score": 0.76,
+   "len": 1509
+  },
+  "qa-docker-py-01": {
+   "score": 0.88,
+   "len": 1515
+  },
+  "qa-tox-01": {
+   "score": 0.24,
+   "len": 296
+  }
+ },
+ "sanity_37flash": {
+  "qa-pint-01": 1.0,
+  "qa-sanic-01": 1.0,
+  "qa-docker-py-01": 1.0,
+  "qa-dwave-cloud-client-01": 0.98,
+  "qa-tox-01": 0.98,
+  "qa-responses-01": 0.14
+ }
+}

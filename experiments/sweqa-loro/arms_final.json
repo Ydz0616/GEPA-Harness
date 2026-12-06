@@ -1,0 +1,173 @@
+{
+ "arms": {
+  "A_allqwen": {
+   "reflector": "qwen3.5-9b",
+   "improver": "qwen3.5-9b",
+   "cells": {
+    "IQ": {
+     "n": 59,
+     "flake_rate": 0.475,
+     "overall": 0.426,
+     "nonflake_mean": 0.631,
+     "nonflake_lat": 0
+    },
+    "IS-R2": {
+     "n": 58,
+     "flake_rate": 0.207,
+     "overall": 0.54,
+     "nonflake_mean": 0.64,
+     "nonflake_lat": 223.0
+    },
+    "IQS-R2": {
+     "n": 56,
+     "flake_rate": 0.304,
+     "overall": 0.458,
+     "nonflake_mean": 0.571,
+     "nonflake_lat": 118.0
+    }
+   }
+  },
+  "B_reflgemini": {
+   "reflector": "gemini-3.8-flash",
+   "improver": "qwen3.5-9b",
+   "cells": {
+    "IS-R2": {
+     "n": 59,
+     "flake_rate": 0.119,
+     "overall": 0.517,
+     "nonflake_mean": 0.56,
+     "nonflake_lat": 872.0
+    },
+    "IQS-R2": {
+     "n": 59,
+     "flake_rate": 0.237,
+     "overall": 0.525,
+     "nonflake_mean": 0.635,
+     "nonflake_lat": 948.0
+    }
+   }
+  },
+  "C_impgemini": {
+   "reflector": "qwen3.5-9b",
+   "improver": "gemini-3.8-flash",
+   "cells": {
+    "IQ": {
+     "n": 56,
+     "flake_rate": 0.107,
+     "overall": 0.575,
+     "nonflake_mean": 0.622,
+     "nonflake_lat": 412.0
+    },
+    "IS-R2": {
+     "n": 56,
+     "flake_rate": 0.0,
+     "overall": 0.776,
+     "nonflake_mean": 0.776,
+     "nonflake_lat": 416.0
+    },
+    "IQS-R2": {
+     "n": 59,
+     "flake_rate": 0.034,
+     "overall": 0.691,
+     "nonflake_mean": 0.702,
+     "nonflake_lat": 484.0
+    }
+   }
+  },
+  "D_bothgemini": {
+   "reflector": "gemini-3.8-flash",
+   "improver": "gemini-3.8-flash",
+   "cells": {
+    "IS-R2": {
+     "n": 59,
+     "flake_rate": 0.153,
+     "overall": 0.66,
+     "nonflake_mean": 0.745,
+     "nonflake_lat": 760.0
+    },
+    "IQS-R2": {
+     "n": 58,
+     "flake_rate": 0.034,
+     "overall": 0.777,
+     "nonflake_mean": 0.798,
+     "nonflake_lat": 876.0
+    }
+   }
+  }
+ },
+ "baseline_I0": {
+  "n": 58,
+  "flake_rate": 0.172,
+  "overall": 0.554,
+  "nonflake_mean": 0.623,
+  "nonflake_lat": 0
+ },
+ "per_fold": {
+  "A|docker/docker-py|IQ": 0.242,
+  "A|docker/docker-py|IS-R2": 0.727,
+  "A|docker/docker-py|IQS-R2": 0.362,
+  "A|dwavesystems/dwave-cloud-client|IQ": 0.192,
+  "A|dwavesystems/dwave-cloud-client|IS-R2": 0.58,
+  "A|getsentry/responses|IQ": 0.5,
+  "A|hgrecco/pint|IQ": 0.414,
+  "A|hgrecco/pint|IQS-R2": 0.63,
+  "A|sanic-org/sanic|IQ": 0.718,
+  "A|sanic-org/sanic|IQS-R2": 0.462,
+  "A|tox-dev/tox|IQ": 0.496,
+  "A|tox-dev/tox|IS-R2": 0.436,
+  "A|dwavesystems/dwave-cloud-client|IQS-R2": 0.544,
+  "A|getsentry/responses|IS-R2": 0.62,
+  "A|hgrecco/pint|IS-R2": 0.55,
+  "A|tox-dev/tox|IQS-R2": 0.191,
+  "A|getsentry/responses|IQS-R2": 0.578,
+  "A|sanic-org/sanic|IS-R2": 0.334,
+  "C|hgrecco/pint|IQ": 0.469,
+  "C|hgrecco/pint|IS-R2": 0.74,
+  "C|hgrecco/pint|IQS-R2": 0.806,
+  "C|getsentry/responses|IQ": 0.662,
+  "C|getsentry/responses|IS-R2": 0.842,
+  "C|getsentry/responses|IQS-R2": 0.752,
+  "C|dwavesystems/dwave-cloud-client|IQ": 0.672,
+  "C|dwavesystems/dwave-cloud-client|IS-R2": 0.782,
+  "C|dwavesystems/dwave-cloud-client|IQS-R2": 0.698,
+  "C|sanic-org/sanic|IQ": 0.57,
+  "C|sanic-org/sanic|IS-R2": 0.736,
+  "C|sanic-org/sanic|IQS-R2": 0.49,
+  "C|docker/docker-py|IQ": 0.644,
+  "C|docker/docker-py|IS-R2": 0.789,
+  "C|docker/docker-py|IQS-R2": 0.684,
+  "C|tox-dev/tox|IQ": 0.404,
+  "C|tox-dev/tox|IS-R2": 0.76,
+  "C|tox-dev/tox|IQS-R2": 0.716,
+  "Bhgrecco/pint|IS-R2": 0.476,
+  "Bhgrecco/pint|IQS-R2": 0.496,
+  "Dhgrecco/pint|IS-R2": 0.348,
+  "Dhgrecco/pint|IQS-R2": 0.78,
+  "Bgetsentry/responses|IS-R2": 0.486,
+  "Bgetsentry/responses|IQS-R2": 0.574,
+  "Dgetsentry/responses|IS-R2": 0.71,
+  "Dgetsentry/responses|IQS-R2": 0.742,
+  "Bdwavesystems/dwave-cloud-client|IS-R2": 0.35,
+  "Bdwavesystems/dwave-cloud-client|IQS-R2": 0.674,
+  "Ddwavesystems/dwave-cloud-client|IS-R2": 0.814,
+  "Ddwavesystems/dwave-cloud-client|IQS-R2": 0.778,
+  "Bsanic-org/sanic|IS-R2": 0.66,
+  "Bsanic-org/sanic|IQS-R2": 0.4,
+  "Dsanic-org/sanic|IS-R2": 0.684,
+  "Dsanic-org/sanic|IQS-R2": 0.748,
+  "Bdocker/docker-py|IS-R2": 0.738,
+  "Bdocker/docker-py|IQS-R2": 0.616,
+  "Ddocker/docker-py|IS-R2": 0.852,
+  "Ddocker/docker-py|IQS-R2": 0.864,
+  "Btox-dev/tox|IS-R2": 0.414,
+  "Btox-dev/tox|IQS-R2": 0.378,
+  "Dtox-dev/tox|IS-R2": 0.552,
+  "Dtox-dev/tox|IQS-R2": 0.74,
+  "A|hgrecco/pint|I0": 0.59,
+  "A|getsentry/responses|I0": 0.574,
+  "A|dwavesystems/dwave-cloud-client|I0": 0.604,
+  "A|sanic-org/sanic|I0": 0.609,
+  "A|docker/docker-py|I0": 0.504,
+  "A|tox-dev/tox|I0": 0.438
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "E_efficiency": {
+  "n": 50,
+  "overall": 0.698,
+  "copout_rate": 0.08,
+  "nonflake_mean": 0.742,
+  "tool_calls": 12.5,
+  "nonflake_lat": null,
+  "cost_per_run": null
+ },
+ "D_bothgemini": {
+  "n": 58,
+  "overall": 0.777,
+  "copout_rate": 0.034,
+  "nonflake_mean": 0.798,
+  "tool_calls": 11.2,
+  "nonflake_lat": 876.0,
+  "cost_per_run": 0.0206
+ },
+ "A_allqwen": {
+  "n": 56,
+  "overall": 0.458,
+  "copout_rate": 0.304,
+  "nonflake_mean": 0.571,
+  "tool_calls": 9.7,
+  "nonflake_lat": 118.0,
+  "cost_per_run": 0.0117
+ },
+ "per_fold": {
+  "E|hgrecco/pint": 0.692,
+  "E|getsentry/responses": 0.762,
+  "E|dwavesystems/dwave-cloud-client": 0.616,
+  "E|sanic-org/sanic": 0.742,
+  "E|docker/docker-py": 0.667,
+  "E|tox-dev/tox": 0.78,
+  "D|hgrecco/pint": 0.78,
+  "D|getsentry/responses": 0.742,
+  "D|dwavesystems/dwave-cloud-client": 0.778,
+  "D|sanic-org/sanic": 0.748,
+  "D|docker/docker-py": 0.864,
+  "D|tox-dev/tox": 0.74
+ }
+}
