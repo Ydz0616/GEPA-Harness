@@ -126,8 +126,8 @@ IQS-R0…R4 = 12 cells per fold, **144 cells total**.
 | IS-R0 | 0.421 | | IQS-R2 | **0.519** |
 | IS-R1 | 0.414 | | IQS-R3 | 0.506 |
 | IS-R2 | 0.445 | | IQS-R4 | 0.466 |
-| IS-R3 | 0.493 | |||
-| IS-R4 | **0.553** (best cell) ||||
+| IS-R3 | 0.493 | | | |
+| IS-R4 | **0.553** (best cell) | | | |
 
 **Cost**: $84.04 total (`experiments/mcp-atlas-loocv/usage_ledger.jsonl`, 151 rows; per-run
 worker cost on hard tasks $0.12–2.15, mean ~$0.7). Token/cost data from Trace Lab
